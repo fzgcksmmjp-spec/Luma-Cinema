@@ -1,0 +1,128 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#111;
+color:#fff;
+header{
+    background-color: #000;
+    padding: 10px 20px;
+    
+}
+}
+.main-header {
+    align-items: center;
+    justify-content: space-between;
+    display: flex; 
+}
+
+
+.logo-group {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    
+}
+.logo{
+    height: 50px;
+
+}
+.hawa {
+    color: white; 
+    font-weight: bold;
+    margin: 0;
+    font-size: 20px;
+}
+
+
+
+.nav-links {
+    margin-top: 20px;
+    
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+
+}
+
+.nav-links a:hover {
+    color: gold;
+}
+
+
+
+.booking{
+width:400px;
+max-width:90%;
+margin:40px auto;
+background:#222;
+padding:30px;
+border-radius:10px;
+}
+
+.booking h2{
+text-align:center;
+margin-bottom:20px;
+color:gold;
+}
+
+label{
+display:block;
+margin-top:15px;
+margin-bottom:5px;
+}
+
+input,
+select{
+width:100%;
+padding:10px;
+border:none;
+border-radius:5px;
+}
+
+button{
+width:100%;
+margin-top:20px;
+padding:12px;
+background:gold;
+color:#000;
+border:none;
+border-radius:5px;
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
+}
+
+button:hover{
+background:orange;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#000;
+margin-top:40px;
+}
+textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+    resize:vertical;
+    margin-top:8px;
+    margin-bottom:20px;
+}
+
+textarea:focus{
+    border-color:#FFD700;
+    outline:none;
+}

@@ -1,0 +1,157 @@
+/* General */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+    line-height:1.6;
+}
+
+
+
+
+.main-header {
+    align-items: center;
+    justify-content: space-between;
+    display: flex;
+    background-color: black; 
+}
+
+
+.logo-group {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    
+}
+.logo{
+    height: 50px;
+
+}
+.hawa {
+    color: white; 
+    font-weight: bold;
+    margin: 0;
+    font-size: 20px;
+}
+
+
+
+.nav-links {
+    margin-top: 20px;
+    
+    
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+
+}
+
+.nav-links a:hover {
+    color: gold;
+}
+
+
+
+/*  About Page */
+
+.about{
+    width:90%;
+    max-width:1000px;
+    margin:40px auto;
+}
+
+.about h1{
+    text-align:center;
+    margin-bottom:20px;
+    color:#222;
+    text-shadow:1px 1px 2px gray;
+}
+
+.about p{
+    margin-bottom:20px;
+    font-size:17px;
+}
+
+.about h2{
+    margin:25px 0 15px;
+    color:#FFD700;
+}
+
+/* Table */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    box-shadow:0 5px 12px rgba(0,0,0,.2);
+    margin-bottom:30px;
+}
+
+th{
+    background:#111;
+    color:white;
+    padding:15px;
+}
+
+td{
+    padding:15px;
+    border:1px solid #ddd;
+}
+
+tbody tr:nth-child(even){
+    background:#f2f2f2;
+}
+
+tbody tr:hover{
+    background:#ffe066;
+    transition:0.3s;
+}
+
+/*Footer*/
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+/* Responsive  */
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+}
+
+nav ul{
+    flex-direction:column;
+    text-align:center;
+    margin-top:15px;
+}
+
+nav ul li{
+    margin:10px 0;
+}
+
+.about h1{
+    font-size:30px;
+}
+
+table{
+    font-size:14px;
+}
+
+}
